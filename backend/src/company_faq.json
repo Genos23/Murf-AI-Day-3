@@ -1,0 +1,34 @@
+{
+  "company": {
+    "name": "Freshworks",
+    "description": "Freshworks provides cloud-based SaaS tools for customer engagement, ITSM and CRM (Freshdesk, Freshservice, Freshworks CRM).",
+    "trusted_by": "75,000+ businesses"
+  },
+  "faqs": [
+    {
+      "id": "what_is_freshworks",
+      "question": "What does Freshworks do?",
+      "answer": "Freshworks builds cloud-based SaaS for customer support, IT service management, CRM and marketing: Freshdesk (helpdesk), Freshservice (ITSM), Freshworks CRM (sales)."
+    },
+    {
+      "id": "who_is_it_for",
+      "question": "Who is this for?",
+      "answer": "Freshworks products target support, sales, marketing and IT teams across small businesses to large enterprises needing customer engagement and helpdesk capabilities."
+    },
+    {
+      "id": "is_there_a_free_tier",
+      "question": "Do you have a free tier or trial?",
+      "answer": "Yes \u2014 several Freshworks products offer a Free plan or free trial (for example, Freshdesk has a Free plan and trials for higher tiers). Check product pricing pages for current details."
+    },
+    {
+      "id": "pricing_basics",
+      "question": "What are the pricing basics?",
+      "answer": "Pricing varies by product and plan. Entry-level paid plans often start from single-digit to low-double-digit USD per user/month depending on the product and billing cadence. Confirm exact pricing on product pages."
+    },
+    {
+      "id": "ai_features",
+      "question": "Does Freshworks use AI?",
+      "answer": "Yes \u2014 Freshworks includes AI capabilities (Freddy AI) for automations and assistants in certain plans and add-ons."
+    }
+  ]
+}
